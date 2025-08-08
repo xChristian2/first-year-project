@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Reservation Form</title>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="login.css">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <a href="seLivrer.html" class="nav-branding">Se Livrer</a>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="seLivrer.html" class="nav-link">Home</a>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Menu</a>
+                        <ul id="navi">
+                            <li><a href="menu1(main).html">Mains</a></li>
+                            <li><a href="menu2(appe).html">Appetizers</a></li>
+                            <li><a href="menu3(dess).html">Desserts</a></li>
+                            <li><a href="menu4(beve).html">Beverages</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="location.html" class="nav-link">Location</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="reserve.html" class="nav-link">Reservation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="About_Us.html" class="nav-link">About us</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                </div>
+            </nav>
+        </header>
+        <script src="script.js"></script>
+        <section class = "banner">
+            <h2>BOOK YOUR TABLE NOW</h2>
+            <div class = "card-container">
+                <div class = "card-img">                  
+                </div>
+                <div class = "card-content">
+                    <h3>Reservation</h3>
+                    <form>
+                        <div class = "form-row">
+                            <select name = "days">
+                                <option value = "day-select">Select Day</option>
+                                <option value = "sunday">Sunday</option>
+                                <option value = "monday">Monday</option>
+                                <option value = "tuesday">Tuesday</option>
+                                <option value = "wednesday">Wednesday</option>
+                                <option value = "thursday">Thursday</option>
+                                <option value = "friday">Friday</option>
+                                <option value = "saturday">Saturday</option>
+                            </select>
+
+                            <select name = "hours">
+                                <option value = "hour-select">Select Hour</option>
+                                <option value = "10">10: 00</option>
+                                <option value = "10">12: 00</option>
+                                <option value = "10">14: 00</option>
+                                <option value = "10">16: 00</option>
+                                <option value = "10">18: 00</option>
+                                <option value = "10">20: 00</option>
+                                <option value = "10">22: 00</option>
+                            </select>
+                        </div>
+                        <div class = "form-row">
+                            <input type = "text" placeholder="Full Name">
+                            <input type = "text" placeholder="Phone Number">
+                        </div>
+                        <div class = "form-row">
+                            <input type = "number" placeholder="How Many Persons?" min = "1">
+                            <input type = "button"  onclick="Reserve()" value = "BOOK TABLE">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <script src="Reserve.js"></script>
+        <!--footer  -->
+        <footer>
+            <div class="footer1">
+              <p>Copyright &copy; 2023 Se Livrer</p>
+              <div class="icon">
+                <a href="https://web.facebook.com/profile.php?id=100089723743005" target="_blank"><ion-icon name="logo-facebook" id="fb"></ion-icon></a>
+                <ion-icon name="logo-instagram" id="inst"></ion-icon>
+                <ion-icon name="logo-twitter" id="twit"></ion-icon>
+              </div>
+            </div>
+          </footer>
+          <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+          <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+      </body>
+</html>

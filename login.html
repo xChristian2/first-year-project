@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="dropdown.css">
+        <title>Se Livrer</title>
+    </head>
+<body> 
+    <nav>
+        <a href="seLivrer.html"><h1 id="image1">Se Livrer</h1></a>
+        <ul class="pad">
+            <li><a href="seLivrer.html">Home</a></li>
+            <li>
+                <a href="#">Menu ▼</a>
+                <ul id="navi">
+                    <li><a href="menu1(main).html">Mains</a></li>
+                    <li><a href="menu2(appe).html">Appetizers</a></li>
+                    <li><a href="menu3(dess).html">Desserts</a></li>
+                    <li><a href="menu4(beve).html">Beverages</a></li>
+                </ul>
+            </li>
+            <li><a href="location.html">Locations</a></li>
+            <li><a href="login.html">Reservation</a></li>
+            <li><a href="About_Us.html">About Us</a></li>
+        </ul>
+    </nav>
+    <section>
+        <div class="form-box">
+            <div class="form-value">
+                <form action="">
+                    <h2>Login</h2>
+                    <div class="inputbox">
+                        <ion-icon name="mail-outline"></ion-icon>
+                        <input type="email" id="email" required>
+                        <label for="">Email</label>
+                    </div>
+                    <div class="inputbox">
+                        <ion-icon name="lock-closed-outline"></ion-icon>
+                        <input type="password" id="password" required>
+                        
+                        <label for="">Password</label>
+                    </div>
+                    <div class="forget">
+                        <label for=""><input type="checkbox">Remember Me  <a href="#">Forget Password</a></label>
+                    </div>
+                    <div class="login">
+                        <input type="button" id="btn" onclick="Login()" value="Login">   
+                    </div>                    
+                    <div class="register">
+                        <p>Don't have an account? Click here. <a href="#"></a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>

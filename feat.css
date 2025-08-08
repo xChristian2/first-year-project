@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url("SEbg4.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+h1 {
+    font-size: 70px;
+    color: white;
+    background: black;
+    text-align: center;
+}
+
+#feature {
+    width: 350;
+    height: 500;
+    background-color: black;
+    display: flex;
+}
+
+p {
+    background-color: black;
+    color: white;
+
+}
+
+
+body{
+    background-image:url(SEbg4.jpg);
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+}
+
+.pad {
+    padding-left: 500px;
+}
+ul {
+    list-style-type: none;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    list-style-position: 0;
+}
+
+ul li {
+    position: relative;
+    display: inline-block;
+}
+
+ul li a {
+    display: block;
+    padding: 25px 30px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    font-size: 25px;
+}
+
+ul li #navi li {
+    display: block;
+    list-style-type: none;
+}
+
+ul li #navi {
+    width: 100%;
+    position: absolute;
+    z-index: 999;
+    display: none;
+}
+
+ul li a:hover {
+    background-color: orange;
+}
+
+ul li:hover #navi{
+    display: block;
+    text-decoration: none;
+    
+}
